@@ -1,0 +1,4 @@
+Added Component: Designator=C19(Capacitor Aluminum 4×5.4)
+Added Pin To Net: NetName=+5 Pin=C19-1
+Added Pin To Net: NetName=GND Pin=C19-2
+Added Member To Class: ClassName=Sheet1 Member=Component C19 =Value

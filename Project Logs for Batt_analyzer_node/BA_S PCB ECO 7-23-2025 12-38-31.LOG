@@ -1,0 +1,11 @@
+Added Component: Designator=C21(Capacitor Aluminum 4×5.4)
+Added Component: Designator=Reset1(SW_KFC)
+Added Pin To Net: NetName=GND Pin=C21-2
+Added Pin To Net: NetName=NRST Pin=Reset1-1
+Added Pin To Net: NetName=GND Pin=Reset1-2
+Added Pin To Net: NetName=NetC21_1 Pin=C21-1
+Added Pin To Net: NetName=NetC21_1 Pin=L1-2
+Added Pin To Net: NetName=NetC21_1 Pin=PS1-2
+Added Net: Name=NetC21_1
+Added Member To Class: ClassName=Sheet1 Member=Component C21 =Value
+Added Member To Class: ClassName=Sheet1 Member=Component Reset1 reset Kay

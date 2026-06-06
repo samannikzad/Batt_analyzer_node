@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=ADC_V Pin=U4-12
+Removed Pin From Net: NetName=ADC_N Pin=U4-13
+Added Component: Designator=Reset1(SW_KFC)
+Added Pin To Net: NetName=NRST Pin=Reset1-1
+Added Pin To Net: NetName=GND Pin=Reset1-2
+Added Pin To Net: NetName=ADC_N Pin=U4-12
+Added Pin To Net: NetName=ADC_V Pin=U4-13
+Added Member To Class: ClassName=Sheet1 Member=Component Reset1 reset Kay

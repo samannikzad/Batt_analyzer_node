@@ -1,0 +1,9 @@
+Change Component Designator: OldDesignator=CALIB NewDesignator=Reset?
+Change Component Description : Designator=PS1 Old Description=DC-DC Converter, SIP4, 1kV unreg, Single Output, 1W, 5V Out, RFM Series New Description=DC-DC Converter, SIP4, 1kV unreg, Single Output, 1W, 5V Out, RFM Series | RECOM Power Inc. RFM-0505S
+Added Component: Designator=Reset1(SW_KFC)
+Added Pin To Net: NetName=NRST Pin=Reset1-1
+Added Pin To Net: NetName=GND Pin=Reset1-2
+Change Net Name : Old Net Name=A New Net Name=MB_P
+Change Net Name : Old Net Name=B New Net Name=MB_N
+Added Differential Pair: Name=MB
+Added Member To Class: ClassName=Sheet1 Member=Component Reset1 reset Kay

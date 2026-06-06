@@ -1,0 +1,4 @@
+Added Component: Designator=Reset1(SW_KFC)
+Added Pin To Net: NetName=NRST Pin=Reset1-1
+Added Pin To Net: NetName=GND Pin=Reset1-2
+Added Member To Class: ClassName=Sheet1 Member=Component Reset1 reset Kay

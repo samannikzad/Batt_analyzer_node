@@ -1,0 +1,23 @@
+Removed Pin From Net: NetName=PAIR_KEY Pin=U4-17
+Added Pin To Net: NetName=PAIR_KEY Pin=U4-38
+Added Pin To Net: NetName=DS1 Pin=S1-1A
+Added Pin To Net: NetName=DS1 Pin=U4-46
+Added Net: Name=DS1
+Added Pin To Net: NetName=DS2 Pin=S1-2A
+Added Pin To Net: NetName=DS2 Pin=U4-45
+Added Net: Name=DS2
+Added Pin To Net: NetName=DS3 Pin=S1-3A
+Added Pin To Net: NetName=DS3 Pin=U4-43
+Added Net: Name=DS3
+Added Pin To Net: NetName=DS4 Pin=S1-4A
+Added Pin To Net: NetName=DS4 Pin=U4-42
+Added Net: Name=DS4
+Added Pin To Net: NetName=DS5 Pin=S1-5A
+Added Pin To Net: NetName=DS5 Pin=U4-41
+Added Net: Name=DS5
+Added Pin To Net: NetName=DS6 Pin=S1-6A
+Added Pin To Net: NetName=DS6 Pin=U4-40
+Added Net: Name=DS6
+Added Pin To Net: NetName=DS7 Pin=S1-7A
+Added Pin To Net: NetName=DS7 Pin=U4-39
+Added Net: Name=DS7

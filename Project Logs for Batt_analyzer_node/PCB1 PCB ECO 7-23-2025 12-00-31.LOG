@@ -1,0 +1,15 @@
+Added Component: Designator=C20(CAPC2012X140N)
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "478-10765-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Purchase_URL"; Value = "https://www.digikey.in/product-detail/en/avx-corporation/W2H15C2238AT1A/478-10765-1-ND/7536625?utm_source=snapeda&utm_medium=aggregator&utm_campaign=symbol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "W2H15C2238AT1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805 AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/W2H15C2238AT1A/AVX%20/%20Kyocera/view-part/1658671/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Reset1(SW_KFC)
+Added Pin To Net: NetName=Batt+12 Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C20-2
+Added Pin To Net: NetName=NRST Pin=Reset1-1
+Added Pin To Net: NetName=GND Pin=Reset1-2
+Added Member To Class: ClassName=Sheet1 Member=Component C20 1u
+Added Member To Class: ClassName=Sheet1 Member=Component Reset1 reset Kay

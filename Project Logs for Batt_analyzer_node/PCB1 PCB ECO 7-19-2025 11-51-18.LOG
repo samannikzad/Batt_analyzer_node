@@ -1,0 +1,103 @@
+Add Component: Footprint Not Found Capacitor Aluminum 5.0×5.4
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found Capacitor Aluminum 5.0×5.4
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found FSMRA4JH04
+Add Component: Footprint Not Found SW_KFC
+Add Component: Footprint Not Found STM32F103C8T6
+Add Component: Footprint Not Found SO-16_SW
+Add Component: Footprint Not Found XTAL-8Mhz(YSX530GA)
+Add Pin To Net: Unknown Pin: Pin C1-1
+Add Pin To Net: Unknown Pin: Pin C1-2
+Add Pin To Net: Unknown Pin: Pin C2-1
+Add Pin To Net: Unknown Pin: Pin C2-2
+Add Pin To Net: Unknown Pin: Pin C4-1
+Add Pin To Net: Unknown Pin: Pin C4-2
+Add Pin To Net: Unknown Pin: Pin C5-1
+Add Pin To Net: Unknown Pin: Pin C5-2
+Add Pin To Net: Unknown Pin: Pin C6-1
+Add Pin To Net: Unknown Pin: Pin C6-2
+Add Pin To Net: Unknown Pin: Pin C7-1
+Add Pin To Net: Unknown Pin: Pin C7-2
+Add Pin To Net: Unknown Pin: Pin C8-1
+Add Pin To Net: Unknown Pin: Pin C8-2
+Add Pin To Net: Unknown Pin: Pin C9-1
+Add Pin To Net: Unknown Pin: Pin C9-2
+Add Pin To Net: Unknown Pin: Pin C10-1
+Add Pin To Net: Unknown Pin: Pin C10-2
+Add Pin To Net: Unknown Pin: Pin C11-1
+Add Pin To Net: Unknown Pin: Pin C11-2
+Add Pin To Net: Unknown Pin: Pin C12-1
+Add Pin To Net: Unknown Pin: Pin C12-2
+Add Pin To Net: Unknown Pin: Pin C13-1
+Add Pin To Net: Unknown Pin: Pin C13-2
+Add Pin To Net: Unknown Pin: Pin C14-1
+Add Pin To Net: Unknown Pin: Pin C14-2
+Add Pin To Net: Unknown Pin: Pin func1-1
+Add Pin To Net: Unknown Pin: Pin func1-2
+Add Pin To Net: Unknown Pin: Pin Reset1-1
+Add Pin To Net: Unknown Pin: Pin Reset1-2
+Add Pin To Net: Unknown Pin: Pin U4-1
+Add Pin To Net: Unknown Pin: Pin U4-5
+Add Pin To Net: Unknown Pin: Pin U4-6
+Add Pin To Net: Unknown Pin: Pin U4-7
+Add Pin To Net: Unknown Pin: Pin U4-8
+Add Pin To Net: Unknown Pin: Pin U4-9
+Add Pin To Net: Unknown Pin: Pin U4-12
+Add Pin To Net: Unknown Pin: Pin U4-13
+Add Pin To Net: Unknown Pin: Pin U4-17
+Add Pin To Net: Unknown Pin: Pin U4-23
+Add Pin To Net: Unknown Pin: Pin U4-24
+Add Pin To Net: Unknown Pin: Pin U4-29
+Add Pin To Net: Unknown Pin: Pin U4-30
+Add Pin To Net: Unknown Pin: Pin U4-31
+Add Pin To Net: Unknown Pin: Pin U4-32
+Add Pin To Net: Unknown Pin: Pin U4-34
+Add Pin To Net: Unknown Pin: Pin U4-35
+Add Pin To Net: Unknown Pin: Pin U4-36
+Add Pin To Net: Unknown Pin: Pin U4-37
+Add Pin To Net: Unknown Pin: Pin U4-44
+Add Pin To Net: Unknown Pin: Pin U4-47
+Add Pin To Net: Unknown Pin: Pin U4-48
+Add Pin To Net: Unknown Pin: Pin U5-1
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-4
+Add Pin To Net: Unknown Pin: Pin U5-5
+Add Pin To Net: Unknown Pin: Pin U5-6
+Add Pin To Net: Unknown Pin: Pin U5-7
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-9
+Add Pin To Net: Unknown Pin: Pin U5-12
+Add Pin To Net: Unknown Pin: Pin U5-13
+Add Pin To Net: Unknown Pin: Pin U5-15
+Add Pin To Net: Unknown Pin: Pin U5-16
+Add Pin To Net: Unknown Pin: Pin Y1-1
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Class Member: Failed to add class member : Component C1 10uF
+Add Class Member: Failed to add class member : Component C2 100n
+Add Class Member: Failed to add class member : Component C4 100uF
+Add Class Member: Failed to add class member : Component C5 100n
+Add Class Member: Failed to add class member : Component C6 22p
+Add Class Member: Failed to add class member : Component C7 22p
+Add Class Member: Failed to add class member : Component C8 100n
+Add Class Member: Failed to add class member : Component C9 100n
+Add Class Member: Failed to add class member : Component C10 100n
+Add Class Member: Failed to add class member : Component C11 100n
+Add Class Member: Failed to add class member : Component C12 100n
+Add Class Member: Failed to add class member : Component C13 100n
+Add Class Member: Failed to add class member : Component C14 1uf
+Add Class Member: Failed to add class member : Component func1 Right Push Button
+Add Class Member: Failed to add class member : Component Reset1 reset Kay
+Add Class Member: Failed to add class member : Component U4 STM32F103CBt6
+Add Class Member: Failed to add class member : Component U5 ADM2483
+Add Class Member: Failed to add class member : Component Y1 XTAL

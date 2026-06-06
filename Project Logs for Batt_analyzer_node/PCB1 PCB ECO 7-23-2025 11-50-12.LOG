@@ -1,0 +1,15 @@
+Added Component: Designator=CR2(SOD123(AK))
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Nexperia USA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PMEG6010CEGWX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-123 NXP Semiconductors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PMEG6010CEGWX/Nexperia%20USA%20Inc./view-part/773642/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Reset1(SW_KFC)
+Added Pin To Net: NetName=GND Pin=CR2-A
+Added Pin To Net: NetName=Batt+12 Pin=CR2-K
+Added Pin To Net: NetName=NRST Pin=Reset1-1
+Added Pin To Net: NetName=GND Pin=Reset1-2
+Added Member To Class: ClassName=Sheet1 Member=Component CR2 SMF6.5A TVS
+Added Member To Class: ClassName=Sheet1 Member=Component Reset1 reset Kay

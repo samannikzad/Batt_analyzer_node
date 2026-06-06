@@ -1,0 +1,281 @@
+Added Component: Designator=ADD1(SOLDER-BUTTON)
+Added Component: Designator=ADD2(SOLDER-BUTTON)
+Added Component: Designator=ADD3(SOLDER-BUTTON)
+Added Component: Designator=ADD4(SOLDER-BUTTON)
+Added Component: Designator=ADD5(SOLDER-BUTTON)
+Add Component: Footprint Not Found Capacitor Aluminum 5.0×5.4
+Add Component: Footprint Not Found CAPC2012X140N
+Added Component: Designator=C3(CAPC2012X140N)
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "478-10765-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Purchase_URL"; Value = "https://www.digikey.in/product-detail/en/avx-corporation/W2H15C2238AT1A/478-10765-1-ND/7536625?utm_source=snapeda&utm_medium=aggregator&utm_campaign=symbol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "W2H15C2238AT1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805 AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/W2H15C2238AT1A/AVX%20/%20Kyocera/view-part/1658671/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found Capacitor Aluminum 5.0×5.4
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Add Component: Footprint Not Found CAPC2012X140N
+Added Component: Designator=CR1(SOD123(AK))
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Nexperia USA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PMEG6010CEGWX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-123 NXP Semiconductors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PMEG6010CEGWX/Nexperia%20USA%20Inc./view-part/773642/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D1(LED-0805-BLUE)
+Added Component: Designator=D2(LED-0805-BLUE)
+Add Component: Footprint Not Found FSMRA4JH04
+Added Component: Designator=J1(SOT23-3)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PSM712/Protek+Devices/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Protek Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PSM712"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PSM712/Protek+Devices/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J2(TE_RJ45-8N3-B)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RJ45-8N3-B"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RJ45-8N3-B/TE%20Connectivity%20Corcom%20Filters/view-part/2770351/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TE_purchase_URL"; Value = "https://www.te.com/usa-en/product-1-6609212-3.html?te_bu=Cor&te_type=disp&te_campaign=seda_glo_cor-seda-global-disp-prtnr-fy19-seda-model-bom-cta_sma-317_1&elqCampaignId=32493"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J3(TE_RJ45-8N3-B)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RJ45-8N3-B"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RJ45-8N3-B/TE%20Connectivity%20Corcom%20Filters/view-part/2770351/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TE_purchase_URL"; Value = "https://www.te.com/usa-en/product-1-6609212-3.html?te_bu=Cor&te_type=disp&te_campaign=seda_glo_cor-seda-global-disp-prtnr-fy19-seda-model-bom-cta_sma-317_1&elqCampaignId=32493"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=P1(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PRG1(HDR1X3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PS1(CONV_RFM-0505S)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RFM-0505S/Recom+Power/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Recom Power"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RFM-0505S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SIP-4 Recom Power"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RFM-0505S/Recom+Power/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "4k7"; VariantName = "[No Variations]"
+Added Component: Designator=R2(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "4k7"; VariantName = "[No Variations]"
+Added Component: Designator=R3(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "3k"; VariantName = "[No Variations]"
+Added Component: Designator=R4(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "1k"; VariantName = "[No Variations]"
+Added Component: Designator=R5(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "1k"; VariantName = "[No Variations]"
+Added Component: Designator=R6(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "1k"; VariantName = "[No Variations]"
+Added Component: Designator=R7(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R8(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "4.7k"; VariantName = "[No Variations]"
+Added Component: Designator=R9(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "4.7k"; VariantName = "[No Variations]"
+Added Component: Designator=R10(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "20R"; VariantName = "[No Variations]"
+Added Component: Designator=R11(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "4.7k"; VariantName = "[No Variations]"
+Added Component: Designator=R12(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "20R"; VariantName = "[No Variations]"
+Added Component: Designator=R13(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "20R"; VariantName = "[No Variations]"
+Added Component: Designator=R14(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R15(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Added Component: Designator=R16(0805-RES)
+Add component (AddParameter): Name = "Value"; Value = "1k"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found SW_KFC
+Added Component: Designator=S1(SW_DS04-254-2-07BK-SMT)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/DS04-254-2-07BK-SMT/Same+Sky/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Same Sky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "DS04-254-2-07BK-SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/DS04-254-2-07BK-SMT/Same+Sky/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=T1(phoenix terminal 4)
+Add component (AddParameter): Name = "ComponentLinkURL"; Value = "www.picpars.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "Seyed Mohsen Ghasemain"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "E-mail"; Value = "picpars@gmail.com"; VariantName = "[No Variations]"
+Added Component: Designator=U1(VREG_L7805CDT-TR)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "L7805CDT-TR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TO-252 STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/L7805CDT-TR/STMicroelectronics/view-part/423306/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U2(VREG_L7805CDT-TR)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "L7805CDT-TR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TO-252 STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/L7805CDT-TR/STMicroelectronics/view-part/423306/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U3(SOT223_N)
+Add component (AddParameter): Name = "Data"; Value = "16-12-2016"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "Ali Hafizi"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found STM32F103C8T6
+Add Component: Footprint Not Found SO-16_SW
+Add Component: Footprint Not Found XTAL-8Mhz(YSX530GA)
+Added Pin To Net: NetName=+5_i Pin=PS1-4
+Added Pin To Net: NetName=+5_i Pin=R9-2
+Added Pin To Net: NetName=+5_i Pin=U1-2
+Added Net: Name=+5_i
+Added Pin To Net: NetName=+5 Pin=PS1-2
+Added Pin To Net: NetName=+5 Pin=U2-2
+Added Pin To Net: NetName=+5 Pin=U3-3
+Added Net: Name=+5
+Added Pin To Net: NetName=+12 Pin=ADD2-1
+Added Pin To Net: NetName=+12 Pin=ADD4-1
+Added Pin To Net: NetName=+12 Pin=U1-1
+Added Net: Name=+12
+Added Pin To Net: NetName=ADC_N Pin=C3-1
+Added Pin To Net: NetName=ADC_N Pin=R2-2
+Added Net: Name=ADC_N
+Added Pin To Net: NetName=ADC_V Pin=R3-2
+Added Pin To Net: NetName=ADC_V Pin=R4-1
+Added Net: Name=ADC_V
+Added Pin To Net: NetName=A Pin=J1-2
+Added Pin To Net: NetName=A Pin=J2-1
+Added Pin To Net: NetName=A Pin=J3-1
+Added Pin To Net: NetName=A Pin=P1-1
+Added Pin To Net: NetName=A Pin=R9-1
+Added Net: Name=A
+Added Pin To Net: NetName=Batt+12 Pin=R3-1
+Added Pin To Net: NetName=Batt+12 Pin=T1-1
+Added Pin To Net: NetName=Batt+12 Pin=U2-1
+Added Net: Name=Batt+12
+Added Pin To Net: NetName=B Pin=J1-1
+Added Pin To Net: NetName=B Pin=J2-2
+Added Pin To Net: NetName=B Pin=J3-2
+Added Pin To Net: NetName=B Pin=R7-2
+Added Pin To Net: NetName=B Pin=R8-1
+Added Net: Name=B
+Added Pin To Net: NetName=DE_ Pin=R10-2
+Added Net: Name=DE_
+Added Pin To Net: NetName=DE Pin=R10-1
+Added Net: Name=DE
+Added Pin To Net: NetName=GND_i Pin=ADD3-1
+Added Pin To Net: NetName=GND_i Pin=ADD5-1
+Added Pin To Net: NetName=GND_i Pin=J1-3
+Added Pin To Net: NetName=GND_i Pin=PS1-3
+Added Pin To Net: NetName=GND_i Pin=R8-2
+Added Pin To Net: NetName=GND_i Pin=U1-3
+Added Net: Name=GND_i
+Added Net: Name=GND_N2
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=CR1-A
+Added Pin To Net: NetName=GND Pin=D1-2
+Added Pin To Net: NetName=GND Pin=D2-2
+Added Pin To Net: NetName=GND Pin=PRG1-3
+Added Pin To Net: NetName=GND Pin=PS1-1
+Added Pin To Net: NetName=GND Pin=R4-2
+Added Pin To Net: NetName=GND Pin=S1-1B
+Added Pin To Net: NetName=GND Pin=S1-2B
+Added Pin To Net: NetName=GND Pin=S1-3B
+Added Pin To Net: NetName=GND Pin=S1-4B
+Added Pin To Net: NetName=GND Pin=S1-5B
+Added Pin To Net: NetName=GND Pin=S1-6B
+Added Pin To Net: NetName=GND Pin=S1-7B
+Added Pin To Net: NetName=GND Pin=T1-2
+Added Pin To Net: NetName=GND Pin=T1-3
+Added Pin To Net: NetName=GND Pin=U2-3
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Net: Name=GND
+Added Pin To Net: NetName=MCU_LED Pin=R6-2
+Added Net: Name=MCU_LED
+Added Pin To Net: NetName=NetADD1_1 Pin=ADD1-1
+Added Pin To Net: NetName=NetADD1_1 Pin=R11-1
+Added Net: Name=NetADD1_1
+Added Pin To Net: NetName=NetADD2_2 Pin=ADD2-2
+Added Pin To Net: NetName=NetADD2_2 Pin=J2-6
+Added Pin To Net: NetName=NetADD2_2 Pin=J2-7
+Added Pin To Net: NetName=NetADD2_2 Pin=J2-8
+Added Net: Name=NetADD2_2
+Added Pin To Net: NetName=NetADD3_2 Pin=ADD3-2
+Added Pin To Net: NetName=NetADD3_2 Pin=J2-3
+Added Pin To Net: NetName=NetADD3_2 Pin=J2-4
+Added Pin To Net: NetName=NetADD3_2 Pin=J2-5
+Added Net: Name=NetADD3_2
+Added Pin To Net: NetName=NetADD4_2 Pin=ADD4-2
+Added Pin To Net: NetName=NetADD4_2 Pin=J3-6
+Added Pin To Net: NetName=NetADD4_2 Pin=J3-7
+Added Pin To Net: NetName=NetADD4_2 Pin=J3-8
+Added Net: Name=NetADD4_2
+Added Pin To Net: NetName=NetADD5_2 Pin=ADD5-2
+Added Pin To Net: NetName=NetADD5_2 Pin=J3-3
+Added Pin To Net: NetName=NetADD5_2 Pin=J3-4
+Added Pin To Net: NetName=NetADD5_2 Pin=J3-5
+Added Net: Name=NetADD5_2
+Added Net: Name=NetC6_1
+Added Net: Name=NetC7_1
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=R5-1
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=NetD2_1 Pin=R6-1
+Added Net: Name=NetD2_1
+Added Pin To Net: NetName=Netfunc1_2 Pin=R15-2
+Added Pin To Net: NetName=Netfunc1_2 Pin=R16-2
+Added Net: Name=Netfunc1_2
+Added Pin To Net: NetName=NetP1_2 Pin=P1-2
+Added Pin To Net: NetName=NetP1_2 Pin=R7-1
+Added Net: Name=NetP1_2
+Added Pin To Net: NetName=NRST Pin=R14-1
+Added Net: Name=NRST
+Added Pin To Net: NetName=NTC Pin=CR1-K
+Added Pin To Net: NetName=NTC Pin=R1-1
+Added Pin To Net: NetName=NTC Pin=R2-1
+Added Pin To Net: NetName=NTC Pin=T1-4
+Added Net: Name=NTC
+Added Pin To Net: NetName=PAIR_KEY Pin=R15-1
+Added Net: Name=PAIR_KEY
+Added Pin To Net: NetName=PV Pin=ADD1-2
+Added Net: Name=PV
+Added Pin To Net: NetName=RX_ Pin=R12-2
+Added Net: Name=RX_
+Added Pin To Net: NetName=RX Pin=R12-1
+Added Net: Name=RX
+Added Pin To Net: NetName=SWCLK Pin=PRG1-2
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=PRG1-1
+Added Net: Name=SWDIO
+Added Pin To Net: NetName=TX_ Pin=R13-2
+Added Net: Name=TX_
+Added Pin To Net: NetName=TX Pin=R13-1
+Added Net: Name=TX
+Added Pin To Net: NetName=V3.3 Pin=R1-2
+Added Pin To Net: NetName=V3.3 Pin=R14-2
+Added Pin To Net: NetName=V3.3 Pin=R16-1
+Added Pin To Net: NetName=V3.3 Pin=U3-2
+Added Pin To Net: NetName=V3.3 Pin=U3-4
+Added Net: Name=V3.3
+Added Pin To Net: NetName=VCC Pin=R5-2
+Added Pin To Net: NetName=VCC Pin=R11-2
+Added Net: Name=VCC
+Added Class: Name=Sheet1
+Added Room: Name=Sheet1

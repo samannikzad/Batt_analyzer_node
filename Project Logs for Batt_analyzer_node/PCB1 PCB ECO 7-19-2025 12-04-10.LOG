@@ -1,0 +1,18 @@
+Added Pin To Net: NetName=A Pin=J2-1
+Added Pin To Net: NetName=B Pin=J2-2
+Added Pin To Net: NetName=NetADD3_2 Pin=J2-3
+Added Pin To Net: NetName=NetADD3_2 Pin=J2-4
+Added Pin To Net: NetName=NetADD3_2 Pin=J2-5
+Added Pin To Net: NetName=NetADD2_2 Pin=J2-6
+Added Pin To Net: NetName=NetADD2_2 Pin=J2-7
+Added Pin To Net: NetName=NetADD2_2 Pin=J2-8
+Added Pin To Net: NetName=A Pin=J3-1
+Added Pin To Net: NetName=B Pin=J3-2
+Added Pin To Net: NetName=NetADD5_2 Pin=J3-3
+Added Pin To Net: NetName=NetADD5_2 Pin=J3-4
+Added Pin To Net: NetName=NetADD5_2 Pin=J3-5
+Added Pin To Net: NetName=NetADD4_2 Pin=J3-6
+Added Pin To Net: NetName=NetADD4_2 Pin=J3-7
+Added Pin To Net: NetName=NetADD4_2 Pin=J3-8
+Added Member To Class: ClassName=Sheet1 Member=Component J2 RJ45-8N3-B
+Added Member To Class: ClassName=Sheet1 Member=Component J3 RJ45-8N3-B

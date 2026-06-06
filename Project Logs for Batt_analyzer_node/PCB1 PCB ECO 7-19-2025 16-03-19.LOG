@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=GND Pin=func1-1
+Removed Member From Class: ClassName=Sheet1 Member=func1
+Added Component: Designator=Reset?(SW_KFC)
+Added Pin To Net: NetName=GND Pin=Reset?-2
+Added Pin To Net: NetName=NetR15_2 Pin=R15-2
+Added Pin To Net: NetName=NetR15_2 Pin=R16-2
+Added Pin To Net: NetName=NetR15_2 Pin=Reset?-1
+Added Net: Name=NetR15_2
+Added Member To Class: ClassName=Sheet1 Member=Component Reset? reset Kay
